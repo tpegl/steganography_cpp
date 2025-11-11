@@ -3,6 +3,8 @@
 This project contains all the base C++ code that makes up another application. There is a NodeJS web application
 that utilises the Node library built by this project
 
+> This Project has also somewhat been superceded by a Rust version which is currently only for image files but will eventually support all the file formats this one does
+
 ### What is this repository for?
 
 * Provides methods for steganography encoding and decoding across multiple file formats, as of v0.0.1 this is JPEG, PNG, PSD and PDF.
