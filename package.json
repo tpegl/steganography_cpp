@@ -1,0 +1,36 @@
+{
+  "name": "@vapourisation/steganography",
+  "description": "This project contains all of the base C++ code that makes up the Steganography application. There is a Node web application that utilises the Node library built by this project",
+  "version": "0.0.4",
+  "main": "index.js",
+  "dependencies": {
+    "bindings": "1.5.0",
+    "cmake-js": "7.2.1",
+    "node-addon-api": "^7.0.0"
+  },
+  "scripts": {
+    "install": "cmake-js install",
+    "build": "cmake-js build"
+  },
+  "types": "./lib/types/index.d.ts",
+  "devDependencies": {
+    "@types/node": "^20.4.5",
+    "typescript": "^5.1.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://gitlab.com/Vapourisation/steganography_cpp.git"
+  },
+  "keywords": [
+    "steganography"
+  ],
+  "author": "vapourisation@proton.me",
+  "license": "ISC",
+  "homepage": "https://gitlab.com/Vapourisation/steganography_cpp.git#readme",
+  "bugs": {
+    "url": "https://gitlab.com/Vapourisation/steganography_cpp/issues"
+  },
+  "directories": {
+    "lib": "lib"
+  }
+}
